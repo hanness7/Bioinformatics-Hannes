@@ -22,7 +22,7 @@ codons = {
 
 #Funktionen, die ich benötige
 
-def reverse_dna(sequenz):
+def reverse_dna(sequenz :str) -> str: 
     '''
     Die Funktion ermittelt die komplementären Basen und dreht die Sequenz einmal um
     '''
@@ -33,7 +33,7 @@ def reverse_dna(sequenz):
             seq_kompl=dict_basen[basen]+seq_kompl #wird gleich reversed zusammengeführt
     return seq_kompl
 
-def auslesen():
+def auslesen() -> str:
     '''
       Die Datei liest die erste und einzige Zeile aus der Datei aus
     '''
@@ -45,7 +45,7 @@ def auslesen():
     return sequenz
 
 
-def readingframes(sequenz):
+def readingframes(sequenz :str) -> set:
     '''
     Diese Funktion liest alle möglichen Proteine mit Start und Stop Codon aus, dabei arbeiten wir nicht in festen 3er Rastern, sondern betrachten alle Möglichkeiten, da wir sonst Start Codons übersehen können
     '''
@@ -69,7 +69,7 @@ def readingframes(sequenz):
                 protein_sequenz.add(protein) #dem Set mit den Proteinen wird ein einzelnes Protein hinzugefügt
     return protein_sequenz
 
-def output(sequenz):
+def output(sequenz :str) -> str:
     '''
     gibt das Ergebnis nach Vorgabe von Rosalind aus
     '''
